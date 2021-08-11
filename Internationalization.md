@@ -50,7 +50,7 @@ Make sure that the variable, which is between the curly brace `{{varName}}` is s
 This can be called in the following way:
 
 	I18Next.of(context).t('components:atoms.countFound', variables: {  
-		count': count.toString(),  
+		'count': count.toString(),  
 	}),
 
 ### In Summary
