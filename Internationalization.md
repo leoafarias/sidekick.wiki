@@ -18,7 +18,7 @@ These are the easiest to handle, it is just a static string that can be translat
 For example:
 
     {  
-		"refresh“: "Actualizar“,
+		"refresh“: "Actualizar",
 		"New Project: "Nuevo Projecto"  
 	}
 The key is then used in the code to place the translation into the UI:
@@ -30,7 +30,7 @@ You may also find nested translations such as:
 
     {  
 		"atoms“: {  
-			"refresh“: "Actualizar“  
+			"refresh": "Actualizar"
 		}  
 	}
 Which is similarly called in code in the following way:
@@ -41,11 +41,11 @@ Which is similarly called in code in the following way:
 You can also encounter variables inside the translations. For example:
 
     {  
-		„atoms“: {  
-			"countFound": "{{count}} encontrado"  
+		"atoms": {  
+			"countFound": "{{count}} encontrado(s)"  
 		}  
 	}
-Make sure that the veriable, which is between the curly brace `{{varName}}` is still part of the value after translation, but place it wherever it fits.
+Make sure that the variable, which is between the curly brace `{{varName}}` is still part of the value after translation, but place it wherever it fits.
 
 This can be called in the following way:
 
@@ -54,8 +54,7 @@ This can be called in the following way:
 	}),
 
 ### In Summary
-You can specify the way translations will be called in the actual source code! The file `components.json`, where the name of the file components is also the namespace for the translation. After that a : is following to tell the I18Next package  
-that now he can go and find the first root-key in the namespace. In Example 3 you can see that atoms is one of the root keys. Now with every `.` you can specify the nested key inside atoms (in code). You can structure and nest as deep as your app needs, but try to keep it as simple as possible, please.
+You can specify the way translations will be called in the actual source code! The file `components.json`, where the name of the file components is also the namespace for the translation. After that a `:` is following to tell the I18Next package that now he can go and find the first root-key in the namespace. In Example 3 you can see that atoms is one of the root keys. Now with every `.` you can specify the nested key inside atoms (in code). You can structure and nest as deep as your app needs, but try to keep it as simple as possible, please.
 ## Adding a language into Flutter
 The hard part's done. Now let's let Sidekick know about the new language.
 
@@ -75,7 +74,7 @@ You're nearly done! Now, we need to show the user the proper language name in th
 
 ![localization in settings.json](https://i.imgur.com/H1Wp2rz.png)
 
-Note: You need to add your language entry (For example: `"es-ES“: "Español“`) to all existing  
+Note: You need to add your language entry (For example: `"es-ES": "Español"`) to all existing  
 `settings.json`!
 
 That’s it! That’s all you need to do to add a new translation. Flutter will now automatically  
