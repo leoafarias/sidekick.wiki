@@ -18,7 +18,7 @@ These are the easiest to handle, it is just a static string that can be translat
 For example:
 
     {  
-		"refresh“: "Actualizar",
+		"refresh": "Actualizar",
 		"New Project: "Nuevo Projecto"  
 	}
 The key is then used in the code to place the translation into the UI:
@@ -29,7 +29,7 @@ The key is then used in the code to place the translation into the UI:
 You may also find nested translations such as:
 
     {  
-		"atoms“: {  
+		"atoms": {  
 			"refresh": "Actualizar"
 		}  
 	}
