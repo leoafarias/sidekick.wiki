@@ -74,8 +74,7 @@ You're nearly done! Now, we need to show the user the proper language name in th
 
 ![localization in settings.json](https://i.imgur.com/H1Wp2rz.png)
 
-Note: You need to add your language entry (For example: `"es-ES": "Español"`) to all existing  
-`settings.json`!
+**Note: You need to add your language entry (For example: `"es-ES": "Español"`) to all existing `settings.json`!**
 
 That’s it! That’s all you need to do to add a new translation. Flutter will now automatically  
 detect and read the new language and provide it in the `DropdownMenu`. Congrats!
