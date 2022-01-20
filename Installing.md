@@ -3,7 +3,18 @@ Installing Sidekick is super simple and should only take a few minutes! To start
 # Windows
 There are two ways to install Sidekick on Windows. Firstly, with an MSIX, named `Sidekick-windows-x.x.x.msix`, you should run this if you wish to install Sidekick on you PC, please check Installing with MSIX for instructions. Alternatively, you can just run `Sidekick.exe` to use Sidekick without having to install anything. This is done by downloading `windows-x.x.x.zip`
 
-### Installing with MSIX (Recommended)
+### Installing from the Microsoft Store (Recommended)
+
+Click the button below in order to navigate to the Microsoft Store, where you can install Sidekick.
+
+<a href="https://www.microsoft.com/store/productId/9NZ54K8CW0WG"><img src="https://getbadgecdn.azureedge.net/images/English_L.png" width="200" /></a>
+
+### Installing with MSIX (>=0.2.0)
+Download the `Sidekick-windows-x.x.x.msix` and install it.
+
+> In version 0.2.0, you have to download `Sidekick-windows-signed-x.x.x.msix` instead.
+
+### Installing with MSIX (<0.2.0)
 Unfortunately, it isn't as easy as opening the file and installing it as we do not have a signed certificate (yet).
 
 To install Sidekick, first right-click and click on `Properties`.
