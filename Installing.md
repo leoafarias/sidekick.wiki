@@ -23,7 +23,7 @@ Unfortunately, it isn't as easy as opening the file and installing it as we do n
 
 To install Sidekick, first right-click and click on `Properties`.
 
-Then, navigate to `Digital Signatures`. You will see only one signature called `Msix Testing`, you will need to add this to the windows key-store. To do this, please double-click on the signature and click on `View Certificate`. Next, click on `Install Certificate` and then on `Local System`. Finally you'll need to select they key-store called `Trusted Root Certification Authorities` under `Browse`.
+Then, navigate to `Digital Signatures`. You will see only one signature called `Msix Testing` or `Sidekick`, you will need to add this to the windows key-store. To do this, please double-click on the signature and click on `View Certificate`. Next, click on `Install Certificate` and then on `Local System`. Finally you'll need to select they key-store called `Trusted Root Certification Authorities` under `Browse`.
 
 After completing those steps you should now be able to install Sidekick using the MSIX package.
 
