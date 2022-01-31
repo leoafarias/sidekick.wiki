@@ -9,12 +9,16 @@ Click the button below in order to navigate to the Microsoft Store, where you ca
 
 <a href="https://www.microsoft.com/store/productId/9NZ54K8CW0WG"><img src="https://getbadgecdn.azureedge.net/images/English_L.png" width="200" /></a>
 
-### Installing with MSIX (>=0.2.0)
-Download the `Sidekick-windows-x.x.x.msix` and install it.
+### Installing with MSIX from the Store (>=0.2.0)
+Download the `Sidekick-windows-x.x.x-MS-S.msix` and install it.
 
 > In version 0.2.0, you have to download `Sidekick-windows-signed-x.x.x.msix` instead.
 
-### Installing with MSIX (<0.2.0)
+> ⚠️ This version is signed, but automatic updates are disabled as they are designed to be done through the MS Store. To install through other methods, please refer to the next section, **Installing with MSIX**
+
+### Installing with MSIX 
+Download the `Sidekick-windows-x.x.x.msix`
+
 Unfortunately, it isn't as easy as opening the file and installing it as we do not have a signed certificate (yet).
 
 To install Sidekick, first right-click and click on `Properties`.
