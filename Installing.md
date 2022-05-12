@@ -3,6 +3,11 @@ Installing Sidekick is super simple and should only take a few minutes! To start
 # Windows
 There are two ways to install Sidekick on Windows. Firstly, with an MSIX, named `Sidekick-windows-x.x.x.msix`, you should run this if you wish to install Sidekick on you PC, please check Installing with MSIX for instructions. Alternatively, you can just run `Sidekick.exe` to use Sidekick without having to install anything. This is done by downloading `windows-x.x.x.zip`
 
+## Microsoft Store
+Microsoft unfortunately has imposed some restrictions on Sidekick:
+- Download Flutter release as ZIP removed
+- No "Update Available" badge
+
 ### Installing from the Microsoft Store (Recommended)
 
 Click the button below in order to navigate to the Microsoft Store, where you can install Sidekick.
@@ -16,7 +21,7 @@ Download the `Sidekick-windows-x.x.x-MS-S.msix` and install it.
 
 > ⚠️ This version is signed, but automatic updates are disabled as they are designed to be done through the MS Store. To install through other methods, please refer to the next section, **Installing with MSIX**
 
-### Installing with MSIX 
+## Installing with MSIX 
 Download the `Sidekick-windows-x.x.x.msix`
 
 Unfortunately, it isn't as easy as opening the file and installing it as we do not have a signed certificate (yet).
